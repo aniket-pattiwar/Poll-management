@@ -1,0 +1,6 @@
+{
+  "name": "Poll Manager",
+  "description": "A comprehensive poll management platform featuring search, multi-faceted filtering, instant voting, and real-time creator analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
